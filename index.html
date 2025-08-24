@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>User Scanner</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background: #111;
+      color: #eee;
+      padding: 20px;
+    }
+    .card {
+      background: #222;
+      padding: 20px;
+      margin: 10px auto;
+      border-radius: 12px;
+      max-width: 400px;
+      box-shadow: 0 0 10px rgba(255,255,255,0.1);
+    }
+    h2 {
+      color: #9b5cff;
+    }
+  </style>
+</head>
+<body>
+  <h2>🔍 User Network Scanner</h2>
+  <div class="card">
+    <p><b>Public IP:</b> {{ ip }}</p>
+    <p><b>User Agent:</b> {{ user_agent }}</p>
+    <p><b>ISP:</b> {{ ip_data.isp }}</p>
+    <p><b>Country:</b> {{ ip_data.country }}</p>
+    <p><b>Region:</b> {{ ip_data.regionName }}</p>
+    <p><b>City:</b> {{ ip_data.city }}</p>
+    <p><b>Timezone:</b> {{ ip_data.timezone }}</p>
+  </div>
+</body>
+</html>
